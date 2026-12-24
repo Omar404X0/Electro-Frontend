@@ -6,7 +6,7 @@ import { faMoon, faSun, faBars, faXmark, faMagnifyingGlass, faHome, faTrash, faM
 import { useRouter } from 'next/navigation'
 
 
-const API_BASE_URL = "https://electro-backend-2dx5.onrender.com";
+const API_URL = process.env.NEXT_PUBLIC_API_URL ?? "https://electro-backend.vercel.app";
 
 type CartItem = {
   id: number;
