@@ -6,7 +6,7 @@ import { useRouter } from 'next/navigation'
 import { useEffect, useState } from "react";
 import type { MouseEvent } from "react";
 
-const API_BASE_URL = "https://electro-backend-2dx5.onrender.com";
+const API_URL = process.env.NEXT_PUBLIC_API_URL ?? "https://electro-backend.vercel.app";
 
 type PurchaseItem = {
   id: number;
