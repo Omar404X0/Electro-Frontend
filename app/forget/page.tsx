@@ -6,7 +6,7 @@ import { useRouter } from 'next/navigation'
 import { useState, useRef } from "react";
 import type { MouseEvent } from "react";
 
-const API_URL = process.env.NEXT_PUBLIC_API_URL ?? "https://electro-backend.vercel.app";
+const API_BASE_URL = process.env.NEXT_PUBLIC_API_URL ?? "https://electro-backend.vercel.app";
 
 export default function ForgotPasswordPage() {
   const [dark, setDark] = useState(false)
